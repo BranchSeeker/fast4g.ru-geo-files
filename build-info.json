@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "repository": "BranchSeeker/fast4g.ru-geo-files",
+  "built_at": "2026-12-26T04:49:46+00:00",
+  "commit": "d32d0e9a8e3f",
+  "categories": {
+    "geosite": {
+      "russian-block": 118405,
+      "whitelist": 1342,
+      "youtube": 183,
+      "geoblock": 960,
+      "telegram": 26,
+      "github": 27,
+      "google-play": 29,
+      "private": 129
+    },
+    "geoip": {
+      "russian-block": 12033,
+      "whitelist": 30655,
+      "youtube": 66,
+      "private": 15
+    }
+  },
+  "sources": [
+    {
+      "category": "russian-block",
+      "url": "https://antizapret.prostovpn.org/domains-export.txt",
+      "sha256": "fcfe2c173f6f1e80b1bd4ccefcc3d4765e3483e6619f676725a7f7a2ecaf71d5",
+      "bytes": 1741105,
+      "items": 117622,
+      "fetched_at": "2026-12-26T04:49:47+00:00"
+    },
+    {
+      "category": "russian-block",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Russia/inside-raw.lst",
+      "sha256": "f1b6ccbf8ea96272af0ae178388814d400009cee541a55b6aa976612aed28ca6",
+      "bytes": 15956,
+      "items": 1182,
+      "fetched_at": "2026-12-26T04:49:48+00:00"
+    },
+    {
+      "category": "whitelist",
+      "url": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/master/data/whitelist",
+      "sha256": "c369ee5b0c1991eeac520135cbdeb8bb34655cc37f53bc1e6bc1d947da97b50b",
+      "bytes": 8847,
+      "items": 465,
+      "fetched_at": "2026-12-26T04:49:48+00:00"
+    },
+    {
+      "category": "whitelist",
+      "url": "https://raw.githubusercontent.com/hxehex/russia-mobile-internet-whitelist/main/whitelist.txt",
+      "sha256": "dfa4ffeec6c97a6feb7c594934d0c8b4e170fadff1d781f0de012ee383832eb9",
+      "bytes": 15648,
+      "items": 910,
+      "fetched_at": "2026-12-26T04:49:48+00:00"
+    },
+    {
+      "category": "youtube",
+      "url": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/master/data/youtube",
+      "sha256": "0c96a8afafe52d85cdf8fa6c9f827b5a91bc467776e11f70b2ad9d18dd0fbbba",
+      "bytes": 3612,
+      "items": 176,
+      "fetched_at": "2026-12-26T04:49:48+00:00"
+    },
+    {
+      "category": "youtube",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Services/youtube.lst",
+      "sha256": "71fac5162d67fce8ffd0be6287de6f9159507abdab21573eb3eda813641582c2",
+      "bytes": 344,
+      "items": 18,
+      "fetched_at": "2026-12-26T04:49:48+00:00"
+    },
+    {
+      "category": "youtube",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/youtube",
+      "sha256": "68084619009bf552b8cc20fc0f97984e6e18d48082b2f75b9d29b8b9dd510e01",
+      "bytes": 2467,
+      "items": 178,
+      "fetched_at": "2026-12-26T04:49:48+00:00"
+    },
+    {
+      "category": "geoblock",
+      "url": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/master/data/category-geoblock-ru",
+      "sha256": "c71fcf9db06e5f4524a337384595959efb15a85a20a8390fbe44ea64f7af5cbc",
+      "bytes": 20787,
+      "items": 772,
+      "fetched_at": "2026-12-26T04:49:48+00:00"
+    },
+    {
+      "category": "geoblock",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Categories/geoblock.lst",
+      "sha256": "7fc41ff662724abfecfc70795a4130995f9072dabccf93638a33037f5f5ac5a5",
+      "bytes": 6622,
+      "items": 465,
+      "fetched_at": "2026-12-26T04:49:48+00:00"
+    },
+    {
+      "category": "telegram",
+      "url": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/master/data/telegram",
+      "sha256": "0dc8201fa080ab4ae8579f96fe41c707bee0a1f2a4b1b2bd4542b9cf66b9b043",
+      "bytes": 499,
+      "items": 26,
+      "fetched_at": "2026-12-26T04:49:48+00:00"
+    },
+    {
+      "category": "github",
+      "url": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/master/data/github",
+      "sha256": "54c72f1e63d19765682181edada4530dfe858a5cfa2cfe936f40fadce4f40f18",
+      "bytes": 670,
+      "items": 27,
+      "fetched_at": "2026-12-26T04:49:48+00:00"
+    },
+    {
+      "category": "google-play",
+      "url": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/master/data/google-play",
+      "sha256": "163bfff8f05b7b3eae5ce1f871d28d7d13844202a0020676b6741038338323a9",
+      "bytes": 1103,
+      "items": 29,
+      "fetched_at": "2026-12-26T04:49:48+00:00"
+    },
+    {
+      "category": "private",
+      "url": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/master/data/private",
+      "sha256": "016a5811f285f0032821e1cb6c00545720ae7af9fe21820551e069ab7febe199",
+      "bytes": 4043,
+      "items": 129,
+      "fetched_at": "2026-12-26T04:49:48+00:00"
+    },
+    {
+      "category": "russian-block",
+      "url": "https://antifilter.download/list/allyouneed.lst",
+      "sha256": "37c9c9579e66ba900eb0ec3449cf2aa4861ab2be8fda0d09cd54d42f70fea222",
+      "bytes": 187717,
+      "items": 12025,
+      "fetched_at": "2026-12-26T04:49:49+00:00"
+    },
+    {
+      "category": "russian-block",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv4/meta.lst",
+      "sha256": "f40e5ba1ded30dceb01300ac2b0644806749620ddd0c8359f90520a5cc2dafb4",
+      "bytes": 1311,
+      "items": 81,
+      "fetched_at": "2026-12-26T04:49:50+00:00"
+    },
+    {
+      "category": "russian-block",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv4/twitter.lst",
+      "sha256": "b8011e0b7f29cef61a76580c75f6840bc6fc3eae0f747fdc5672cc9090c7c6f5",
+      "bytes": 158,
+      "items": 10,
+      "fetched_at": "2026-12-26T04:49:50+00:00"
+    },
+    {
+      "category": "russian-block",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv4/discord.lst",
+      "sha256": "63b7993720bb2db42a70d52d6bbb87e918f9f2cb7cedd32670b32da2f92815ed",
+      "bytes": 143,
+      "items": 10,
+      "fetched_at": "2026-12-26T04:49:50+00:00"
+    },
+    {
+      "category": "whitelist",
+      "url": "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/master/release/text/whitelist.txt",
+      "sha256": "5cf0b8862ad4f3318831dcf2e94076e221320ff47d77f1a12ebe661f613f70f6",
+      "bytes": 115173,
+      "items": 6710,
+      "fetched_at": "2026-12-26T04:49:50+00:00"
+    },
+    {
+      "category": "whitelist",
+      "url": "https://raw.githubusercontent.com/hxehex/russia-mobile-internet-whitelist/main/cidrwhitelist.txt",
+      "sha256": "149d27a8e3502b95b9a378817854c87af6417c2a9bbf0b17eb8f7affef1f3868",
+      "bytes": 470393,
+      "items": 30228,
+      "fetched_at": "2026-12-26T04:49:50+00:00"
+    },
+    {
+      "category": "youtube",
+      "url": "https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS36040",
+      "sha256": "1f6ef84e81e6216edfb9034db1061ef8300c24617b50d27cad219d7df54b122b",
+      "bytes": 17663,
+      "items": 142,
+      "fetched_at": "2026-12-26T04:49:51+00:00"
+    },
+    {
+      "category": "youtube",
+      "url": "data/youtube-ips.txt",
+      "sha256": "da063d3e86f11bd406083f6895208fb0bd5f677302b07609adda7fa76c41f6c6",
+      "bytes": 2632,
+      "items": 140,
+      "fetched_at": "2026-12-26T04:49:45+00:00"
+    },
+    {
+      "category": "private",
+      "url": "builtin:private",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "items": 15,
+      "fetched_at": "2026-12-26T04:49:51+00:00"
+    }
+  ],
+  "files": {
+    "youtube-ips.txt": {
+      "bytes": 1109,
+      "sha256": "949f25d6050656031a126159c696acad380fcf01617b4963c866b11d09f29434"
+    },
+    "HAPP-BLOCKED-ONLY.JSON": {
+      "bytes": 1199,
+      "sha256": "d37cf4fa3bc219be66fddac9aeae71ea7922362f4b1dab1ce8e266194cf94df6"
+    },
+    "HAPP-WHITELIST-JSDELIVR.JSON": {
+      "bytes": 989,
+      "sha256": "ae35b3bd23ae5f4efad79e6d8546963b0dc2f6ebed865b4c84ce050ca767151b"
+    },
+    "russian-block-domains.txt": {
+      "bytes": 1751902,
+      "sha256": "a4ecdf634cbc01d6fc9c35e603ecc378b1001f3a3d88f5c6a1fb442eb995f01f"
+    },
+    "whitelist-ips.txt": {
+      "bytes": 477812,
+      "sha256": "3981113af13595a595f5b29f3ee6e1f69208f21738af3fa8c81b2ce485ba299d"
+    },
+    "HAPP-WHITELIST.JSON": {
+      "bytes": 994,
+      "sha256": "d1f15bc380da3c7ccf92214d4f899cd4360508ad9efa12ecd2e35c52a401f1a4"
+    },
+    "private-ips.txt": {
+      "bytes": 193,
+      "sha256": "4621158e4daa8a2ad3d5e0e93cda0bd4edff90b429aa2ffca62f862509344d1f"
+    },
+    "geoip.dat": {
+      "bytes": 428013,
+      "sha256": "96c3175a5fe61cf1d7d7f338d639d712ea77caef6f4da7344bc79efe7c8d6daa"
+    },
+    "github-domains.txt": {
+      "bytes": 405,
+      "sha256": "a85d2dc53c297eb3bf186a4be68791ec35958d52334dc7833dc142c459277c5d"
+    },
+    "telegram-domains.txt": {
+      "bytes": 317,
+      "sha256": "6ffd22eca24866c52a7337da99c667ce65743f754c013a9d9c7ed610fccbdb13"
+    },
+    "private-domains.txt": {
+      "bytes": 2482,
+      "sha256": "53d060a2776cbdb75f8038384016a12c62c3a81c66ee48dc6e639fd610e3bbd1"
+    },
+    "google-play-domains.txt": {
+      "bytes": 815,
+      "sha256": "c52630ba62931a905a2ab761ff89d3e22621146819bc9799a33ee237a5b53be6"
+    },
+    "russian-block-ips.txt": {
+      "bytes": 187834,
+      "sha256": "973928a3bbe8804270084f2c9321eb647b59a0d83799766544be3d7f1a5b2d17"
+    },
+    "geosite.dat": {
+      "bytes": 2399068,
+      "sha256": "e26d2469ba33284581690dad1977832288e575340d0536dd68b0c1e3c14999c9"
+    },
+    "HAPP-BLOCKED-ONLY-JSDELIVR.JSON": {
+      "bytes": 1194,
+      "sha256": "4d266d979e2323fbbcf2d34c79abfdc794a4e5406da24a9bf53c60ef012002b0"
+    },
+    "whitelist-domains.txt": {
+      "bytes": 20693,
+      "sha256": "48f624c29b972ab0dd9e111f027fa63116782bac84b8c6bd2976be43af5877b7"
+    },
+    "geoblock-domains.txt": {
+      "bytes": 14379,
+      "sha256": "175b68ab8cad27312a307209e171a5296238574a689a7ef3d37615e62f160260"
+    },
+    "youtube-domains.txt": {
+      "bytes": 2512,
+      "sha256": "3ed65cc641ed38511e48adefb9ede521faa64f2b846264d4519f4244bf8a3c8c"
+    }
+  }
+}
